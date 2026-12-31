@@ -1,0 +1,77 @@
+2026-12-10 07:17:29,082 | INFO     | Database initialized ✓
+2026-12-10 07:17:29,138 | INFO     | ==================================================
+2026-12-10 07:17:29,141 | INFO     | WARD Hosting v3 — Starting...
+2026-12-10 07:17:29,141 | INFO     | Owner: 1489001988
+2026-12-10 07:17:29,142 | INFO     | ==================================================
+2026-12-10 07:17:29,142 | INFO     | Start polling.
+2026-12-10 07:17:29,776 | CRITICAL | Polling crashed: Unauthorized
+Traceback (most recent call last):
+  File "<string>", line 2976, in main
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 365, in start_polling
+    await self.reset_webhook(check=False)
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 330, in reset_webhook
+    return await self.bot.delete_webhook()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/bot.py", line 201, in delete_webhook
+    return await self.request(api.Methods.DELETE_WEBHOOK, payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/base.py", line 236, in request
+    return await api.make_request(await self.get_session(), self.server, self.__token, method, data, files,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/api.py", line 140, in make_request
+    return check_result(method, response.content_type, response.status, await response.text())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/api.py", line 121, in check_result
+    exceptions.Unauthorized.detect(description)
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/utils/exceptions.py", line 141, in detect
+    raise cls(description)
+aiogram.utils.exceptions.Unauthorized: Unauthorized
+2026-12-10 07:17:30,005 | ERROR    | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x70e045c9d0>
+2026-12-10 07:17:30,009 | ERROR    | Unclosed connector
+connections: ['[(<aiohttp.client_proto.ResponseHandler object at 0x70e04135b0>, 1005393.005381836)]']
+connector: <aiohttp.connector.TCPConnector object at 0x70e0f09d50>
+2026-12-10 07:20:35,889 | INFO     | Database initialized ✓
+2026-12-10 07:20:35,939 | INFO     | ==================================================
+2026-12-10 07:20:35,939 | INFO     | WARD Hosting v3 — Starting...
+2026-12-10 07:20:35,940 | INFO     | Owner: 1489001988
+2026-12-10 07:20:35,940 | INFO     | ==================================================
+2026-12-10 07:20:35,940 | INFO     | Start polling.
+2026-12-10 07:20:42,021 | ERROR    | Cause exception while getting updates.
+Traceback (most recent call last):
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 381, in start_polling
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/bot.py", line 110, in get_updates
+    result = await self.request(api.Methods.GET_UPDATES, payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/base.py", line 236, in request
+    return await api.make_request(await self.get_session(), self.server, self.__token, method, data, files,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/api.py", line 140, in make_request
+    return check_result(method, response.content_type, response.status, await response.text())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/api.py", line 119, in check_result
+    exceptions.ConflictError.detect(description)
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/utils/exceptions.py", line 140, in detect
+    raise err(cls.text or description)
+aiogram.utils.exceptions.TerminatedByOtherGetUpdates: Terminated by other getupdates request; make sure that only one bot instance is running
+2026-12-10 07:20:52,341 | ERROR    | Cause exception while getting updates.
+Traceback (most recent call last):
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 381, in start_polling
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/bot.py", line 110, in get_updates
+    result = await self.request(api.Methods.GET_UPDATES, payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/base.py", line 236, in request
+    return await api.make_request(await self.get_session(), self.server, self.__token, method, data, files,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/api.py", line 140, in make_request
+    return check_result(method, response.content_type, response.status, await response.text())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/bot/api.py", line 119, in check_result
+    exceptions.ConflictError.detect(description)
+  File "/data/user/0/ru.iiec.pyahmed/files/aarch64-linux-android/lib/python3.11/site-packages/aiogram/utils/exceptions.py", line 140, in detect
+    raise err(cls.text or description)
+aiogram.utils.exceptions.TerminatedByOtherGetUpdates: Terminated by other getupdates request; make sure that only one bot instance is running
